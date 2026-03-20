@@ -14,6 +14,7 @@ Todo List component with unit testing using Jest and React Testing Library.
 - Delete todo
 - Counter updates correctly
 
+
 ## Installation
 ```bash
 npm install
